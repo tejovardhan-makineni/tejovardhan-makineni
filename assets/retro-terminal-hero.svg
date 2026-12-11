@@ -125,9 +125,8 @@
 
   <!-- Left Column: Prompt & Identity -->
   <text x="30" y="68" class="mono cmd">
-    <tspan class="user">tejo@sf-bay</tspan>:<tspan class="path">~</tspan>$ <tspan class="bright">./profile.sh --summary</tspan>
+    <tspan class="user">tejo@sf-bay</tspan>:<tspan class="path">~</tspan>$ <tspan class="bright">./profile.sh --summary</tspan><tspan class="cursor" fill="#ffd60a"> █</tspan>
   </text>
-  <rect class="cursor" x="272" y="57" width="8" height="14" fill="#ffd60a" />
 
   <!-- Role Pill -->
   <rect x="30" y="81" width="356" height="23" fill="#1b160f" stroke="#ffb000" stroke-opacity="0.45" />
@@ -160,8 +159,8 @@
 
   <!-- Right Column: Cycling Pixel Harvest Pod (Brinjal -> Tomato -> Carrot -> Broccoli) -->
   <rect x="628" y="56" width="220" height="258" fill="#0f0c08" stroke="#39e58c" stroke-opacity="0.6" stroke-width="1.4" />
-  <text x="640" y="74" class="mono muted" font-size="10">PIXEL HARVEST // 10 CROPS</text>
-  <text x="836" y="74" text-anchor="end" class="mono emerald" font-size="10">READY</text>
+  <text x="640" y="74" class="mono muted" font-size="10">PIXEL HARVEST</text>
+  <text x="836" y="74" text-anchor="end" class="mono emerald" font-size="10">10 CROPS</text>
 
   <rect x="640" y="83" width="196" height="184" fill="url(#podGlow)" stroke="#ffb000" stroke-opacity="0.25" stroke-dasharray="4 4" />
 
