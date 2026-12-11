@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 350" width="880" height="350" role="img" aria-labelledby="title desc">
+  <title id="title">Tejo Vardhan Makineni — TEJO.OS Retro Terminal</title>
+  <desc id="desc">Senior Member of Technical Staff at Salesforce. Enterprise Agentic AI, Autonomous Workflow Automation, MDIO gRPC Geo-Seismic Streaming, and GRC/Privacy Platforms.</desc>
+
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#ffb000" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1.4" y="2.6" fill="#000000" fill-opacity="0.22" />
+    </pattern>
+
+    <pattern id="stripes" width="8" height="4" patternUnits="userSpaceOnUse">
+      <rect width="8" height="1" fill="#ffb000" fill-opacity="0.38" />
+    </pattern>
+
+    <radialGradient id="podGlow" cx="50%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#39e58c" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#39e58c" stop-opacity="0" />
+    </radialGradient>
+
+    <filter id="amberGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    }
+    .title-lg {
+      font-size: 27px;
+      font-weight: 700;
+      fill: #fff3d1;
+      letter-spacing: 0.5px;
+    }
+    .cmd { font-size: 12.5px; fill: #b38a3e; }
+    .user { fill: #39e58c; font-weight: 700; }
+    .path { fill: #ffd60a; }
+    .bright { fill: #fff3d1; }
+    .body { font-size: 12.6px; fill: #ffcf70; }
+    .muted { font-size: 11px; fill: #b88f44; }
+    .tag { font-size: 11px; font-weight: 700; fill: #fff3d1; letter-spacing: 0.7px; }
+    .chip { font-size: 11.2px; fill: #ffcf70; }
+    .emerald { fill: #39e58c; font-weight: 700; }
+    .gold { fill: #ffd60a; font-weight: 700; }
+
+    /* Default visible state for reduced-motion viewers: show Brinjal */
+    .crop-2, .crop-3, .crop-4 { opacity: 0; }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .cursor {
+        animation: blink 1.1s steps(2, start) infinite;
+      }
+      .led {
+        animation: breathe 2.4s ease-in-out infinite;
+      }
+      .pod-bob {
+        transform-origin: 738px 164px;
+        animation: floatCrop 2.8s ease-in-out infinite;
+      }
+      .ring-1 {
+        transform-origin: 738px 164px;
+        animation: pulseRing 2.8s ease-out infinite;
+      }
+      .ring-2 {
+        transform-origin: 738px 164px;
+        animation: pulseRing 2.8s ease-out 1.4s infinite;
+      }
+      .crop-1 { animation: cycleCrop 10s infinite 0s; }
+      .crop-2 { animation: cycleCrop 10s infinite 2.5s; }
+      .crop-3 { animation: cycleCrop 10s infinite 5s; }
+      .crop-4 { animation: cycleCrop 10s infinite 7.5s; }
+    }
+
+    @keyframes blink {
+      0%, 50% { opacity: 1; }
+      50.01%, 100% { opacity: 0; }
+    }
+    @keyframes breathe {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.32; }
+    }
+    @keyframes floatCrop {
+      0%, 100% { transform: translateY(0px) rotate(-3deg); }
+      50% { transform: translateY(-6px) rotate(4deg); }
+    }
+    @keyframes pulseRing {
+      0% { transform: scale(0.55); opacity: 0.75; }
+      100% { transform: scale(1.45); opacity: 0; }
+    }
+    @keyframes cycleCrop {
+      0%, 22% { opacity: 1; }
+      25%, 97% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+  </style>
+
+  <!-- Outer CRT Chassis -->
+  <rect width="880" height="350" rx="8" fill="#0c0a07" />
+  <rect width="880" height="350" rx="8" fill="url(#grid)" />
+  <rect x="8" y="8" width="864" height="334" rx="4" fill="#120f0a" stroke="#ffb000" stroke-width="1.6" />
+
+  <!-- Window Title Bar -->
+  <rect x="8.8" y="8.8" width="862.4" height="32" fill="#1b160f" />
+  <line x1="8" y1="41" x2="872" y2="41" stroke="#ffb000" stroke-width="1.4" />
+
+  <!-- Retro Window Boxes -->
+  <rect x="20" y="19" width="11" height="11" fill="#0c0a07" stroke="#ffb000" stroke-width="1.4" />
+  <rect x="36" y="19" width="11" height="11" fill="#0c0a07" stroke="#ffb000" stroke-width="1.4" />
+
+  <!-- Titlebar Stripes -->
+  <rect x="58" y="19" width="208" height="11" fill="url(#stripes)" />
+  <text x="440" y="29" text-anchor="middle" class="mono bright" font-size="12" font-weight="700">TEJO.OS v2.7 — ~/tejo-vardhan-makineni</text>
+  <rect x="602" y="19" width="174" height="11" fill="url(#stripes)" />
+
+  <!-- TTY Badge -->
+  <rect x="784" y="16" width="74" height="17" fill="#120f0a" stroke="#ffb000" stroke-opacity="0.45" />
+  <text x="821" y="28" text-anchor="middle" class="mono emerald" font-size="10.5">7+ YRS</text>
+
+  <!-- Left Column: Prompt & Identity -->
+  <text x="30" y="68" class="mono cmd">
+    <tspan class="user">tejo@sf-bay</tspan>:<tspan class="path">~</tspan>$ <tspan class="bright">./profile.sh --summary</tspan>
+  </text>
+  <rect class="cursor" x="272" y="57" width="8" height="14" fill="#ffd60a" />
+
+  <!-- Role Pill -->
+  <rect x="30" y="81" width="356" height="23" fill="#1b160f" stroke="#ffb000" stroke-opacity="0.45" />
+  <rect class="led" x="40" y="89" width="7" height="7" fill="#39e58c" />
+  <text x="55" y="96.5" class="mono tag">SMTS @ SALESFORCE · AUTOMATION FLOW ORG</text>
+
+  <!-- Name -->
+  <text x="30" y="136" class="mono title-lg" filter="url(#amberGlow)">Tejo Vardhan Makineni</text>
+
+  <!-- Bio Lines -->
+  <text x="30" y="162" class="mono body">7+ years architecting Enterprise Agentic AI, Autonomous Workflow</text>
+  <text x="30" y="180" class="mono body">Automation, High-Throughput Cloud/gRPC Systems &amp; GRC/Privacy Platforms.</text>
+  <text x="30" y="201" class="mono muted">Prev: ServiceNow (Sr SWE) · TGS (Cloud SWE) | M.S. CS @ UT Dallas · B.E. @ BITS Pilani</text>
+
+  <!-- Divider -->
+  <line x1="30" y1="219" x2="606" y2="219" stroke="#ffb000" stroke-opacity="0.3" stroke-dasharray="5 4" />
+
+  <!-- 4 Flagship Architecture Modules -->
+  <rect x="30" y="232" width="282" height="34" fill="#19140d" stroke="#ffb000" stroke-opacity="0.24" />
+  <text x="40" y="253" class="mono chip"><tspan class="emerald">[01]</tspan> Salesforce AI Flow Author</text>
+
+  <rect x="324" y="232" width="282" height="34" fill="#19140d" stroke="#ffb000" stroke-opacity="0.24" />
+  <text x="334" y="253" class="mono chip"><tspan class="emerald">[02]</tspan> KG+LLM EAM Sourcing (+60%)</text>
+
+  <rect x="30" y="274" width="282" height="34" fill="#19140d" stroke="#ffb000" stroke-opacity="0.24" />
+  <text x="40" y="295" class="mono chip"><tspan class="emerald">[03]</tspan> MDIO gRPC Seismic API (3x+)</text>
+
+  <rect x="324" y="274" width="282" height="34" fill="#19140d" stroke="#ffb000" stroke-opacity="0.24" />
+  <text x="334" y="295" class="mono chip"><tspan class="emerald">[04]</tspan> AI Control Tower &amp; Privacy GRC</text>
+
+  <!-- Right Column: Cycling Pixel Harvest Pod (Brinjal -> Tomato -> Carrot -> Broccoli) -->
+  <rect x="628" y="56" width="220" height="258" fill="#0f0c08" stroke="#39e58c" stroke-opacity="0.6" stroke-width="1.4" />
+  <text x="640" y="74" class="mono muted" font-size="10">PIXEL HARVEST // 10 CROPS</text>
+  <text x="836" y="74" text-anchor="end" class="mono emerald" font-size="10">READY</text>
+
+  <rect x="640" y="83" width="196" height="184" fill="url(#podGlow)" stroke="#ffb000" stroke-opacity="0.25" stroke-dasharray="4 4" />
+
+  <!-- Corner Reticles -->
+  <path d="M646 95 V89 H652 M824 89 H830 V95 M646 255 V261 H652 M824 261 H830 V255" fill="none" stroke="#ffd60a" stroke-width="1.5" />
+
+  <!-- Expanding Phosphor Shockwave Rings -->
+  <circle class="ring-1" cx="738" cy="164" r="46" fill="none" stroke="#c77dff" stroke-width="1.4" stroke-dasharray="6 4" opacity="0.35" />
+  <circle class="ring-2" cx="738" cy="164" r="46" fill="none" stroke="#39e58c" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.25" />
+
+  <!-- Cycling 16-bit Pixel Produce Sprites (Centered at 738, 164) -->
+  <g class="pod-bob" filter="url(#amberGlow)" shape-rendering="crispEdges">
+    <!-- Crop 1: Pixel Brinjal / Eggplant -->
+    <g class="crop-1" transform="translate(698, 124) scale(5)">
+      <path fill="#2dc653" d="M9 1h2v1H8v2h5V3h-1V2h-1V1z" />
+      <path fill="#7b2cbf" d="M7 4h5v2h2v4h-1v2h-2v2H5v-1H3V9h1V7h2V5h1V4z" />
+      <path fill="#e0aaff" d="M7 5h2v3H7v2H5v1H4V9h1V7h2V5z" />
+    </g>
+
+    <!-- Crop 2: Pixel Heirloom Tomato -->
+    <g class="crop-2" transform="translate(698, 124) scale(5)">
+      <path fill="#1b7a34" d="M7 1h2v1H7z" />
+      <path fill="#2dc653" d="M5 2h6v1H4v1h8V3h-1V2z" />
+      <path fill="#ef233c" d="M3 4h10v1h1v6h-1v2h-2v1H5v-1H3v-2H2V5h1V4z" />
+      <path fill="#ffd6db" d="M4 6h3v1H4v2H3V6h1z" />
+    </g>
+
+    <!-- Crop 3: Pixel Crunchy Carrot -->
+    <g class="crop-3" transform="translate(698, 124) scale(5)">
+      <path fill="#38b000" d="M10 1h1v1h2v2h-4V2h1V1z" />
+      <path fill="#ff7b00" d="M8 4h4v3h-1v2h-1v2H8v2H5v1H3v-2h1v-2h2V8h1V6h1V4z" />
+      <path fill="#ffb703" d="M8 5h2v2H9v2H7v2H5v1H4v-1h2V9h1V7h1V5z" />
+    </g>
+
+    <!-- Crop 4: Pixel Fresh Broccoli -->
+    <g class="crop-4" transform="translate(698, 124) scale(5)">
+      <path fill="#2d9344" d="M4 2h8v1h2v5h-2v1H4V8H2V3h2V2z" />
+      <path fill="#52b788" d="M5 3h6v2H9v1H5V3z" />
+      <path fill="#95d5b2" d="M6 9h4v5H6V9z" />
+    </g>
+  </g>
+
+  <text x="738" y="253" text-anchor="middle" class="mono gold" font-size="10.2">[ CLICK BELOW TO POP CROPS ]</text>
+
+  <!-- Overdrive Charge Bar -->
+  <text x="640" y="284" class="mono muted" font-size="9.5">HARVEST OVERDRIVE</text>
+  <text x="836" y="284" text-anchor="end" class="mono emerald" font-size="9.5">ARMED</text>
+  <rect x="640" y="290" width="196" height="8" fill="#0b0907" stroke="#ffb000" stroke-opacity="0.45" />
+  <rect x="642" y="292" width="188" height="4" fill="#39e58c" />
+
+  <!-- Scanline Overlay -->
+  <rect x="8" y="8" width="864" height="334" rx="4" fill="url(#scanlines)" pointer-events="none" />
+</svg>
